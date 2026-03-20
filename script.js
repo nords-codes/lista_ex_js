@@ -21,21 +21,25 @@
 // }
 // saudacao();
 // somar(1,1);
-function somarNumeros(){
+
+
+
+
+function somarNumeros() {
 
     let soma = 0;
     let continuar = true;
 
 
-    while(continuar){
-        let numero = parseFloat(prompt("digite um numero (ou digite '0' para enserrar):") );
+    while (continuar) {
+        let numero = parseFloat(prompt("digite um numero (ou digite '0' para enserrar):"));
 
         // soma = soma + numero;
         // soma += numero;
 
-        if (isNaN(numero)){
+        if (isNaN(numero)) {
             alert("digite um numero valido!");
-        }else{
+        } else {
             soma += numero;
             console.log(soma);
         }
@@ -46,3 +50,10 @@ function somarNumeros(){
 }
 
 somarNumeros();
+
+function contagem(){
+
+    let contagem = 10
+    
+}
+
